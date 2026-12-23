@@ -40,10 +40,4 @@
 
 ###
 <hr>
-<div align="center">
-  <h3><b>Profile Stats</b></h3>
-  <img src="https://github-profile-trophy.vercel.app?username=MikeRuSe&theme=onedark&column=-1&row=1&margin-w=8&margin-h=8&no-bg=true&no-frame=true&order=4" height="150" alt="trophy graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MikeRuSe&radius=16&theme=github-dark&area=true&order=5&hide_border=true" height="300" alt="activity-graph graph"  />
-</div>
-
 ###
